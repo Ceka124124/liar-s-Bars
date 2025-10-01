@@ -1,0 +1,5 @@
+{
+  "name": "Liar's Bar",
+  "description": "A high-stakes, online multiplayer bluffing card game powered by Firebase concepts. Players must bluff about the cards they play, with a Russian Roulette penalty for getting caught.",
+  "requestFramePermissions": []
+}

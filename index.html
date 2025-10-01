@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liar's Bar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes play-card-animation {
+        from {
+          transform: translateY(0) scale(1);
+          opacity: 1;
+        }
+        to {
+          transform: translateY(-25vh) scale(0.5);
+          opacity: 0.5;
+        }
+      }
+      .animate-play-card {
+        animation: play-card-animation 0.5s ease-out forwards;
+      }
+
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .animate-spin-slow {
+        animation: spin 2s linear infinite;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'serif': ['"Georgia"', 'serif'],
+              'sans': ['"Inter"', 'sans-serif'],
+            },
+            colors: {
+              'table-felt': '#0a4f3b',
+              'wood-dark': '#2a1a1f',
+              'wood-light': '#5c3d3a',
+              'gold-text': '#fde047', // yellow-300
+              'card-back': '#5c2d2d',
+            },
+            boxShadow: {
+              'card': '0 4px 6px rgba(0,0,0,0.3), 0 1px 3px rgba(0,0,0,0.2)',
+              'card-hover': '0 10px 15px rgba(0,0,0,0.4), 0 4px 6px rgba(0,0,0,0.25)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.3.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-wood-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
